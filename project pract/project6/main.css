@@ -1,0 +1,62 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+h2{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+.xyz{
+    display: flex;
+    justify-content: center;
+}
+.team1{
+    height: 250px;
+    width: 250px;
+    background-color: rgb(140, 143, 143);
+    padding: 5px;
+}
+img{
+    height: 90px;
+    width:auto;
+    border-radius: 50%;
+    margin-left: 75px;
+    margin-bottom: 10px;
+}
+.team1 h3{
+    text-align: center;
+    margin-bottom: 15px;
+}
+.team1 p{
+    text-align: center;
+    margin-bottom: 10px;
+}
+button{
+    width: 170px;
+    padding: 5px;
+    font-weight: 400;
+    background-color: rgb(77, 199, 77);
+    color: white;
+    font-style: bold ;
+    border: 1px solid rgb(77, 199, 77);
+    border-radius: 5px;
+    margin-left: 30px;
+    transition: transform 0.3s ease;
+    margin-top: 15px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+button:hover{
+    transform: scale(1.1);
+    border-color: aqua;
+}
+.grdd{
+    padding-top: 50px;
+    padding-left: 180px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    height: 700px;
+    width: 900px;
+    gap: 80px;
+}
